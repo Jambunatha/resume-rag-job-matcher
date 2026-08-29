@@ -1,0 +1,6 @@
+job_file,relevant_resumes
+jd_001.txt,resume_001.docx;resume_003.docx;resume_006.docx;resume_010.docx;resume_011.docx;resume_013.docx;resume_016.docx;resume_020.docx;resume_021.docx;resume_023.docx
+jd_002.txt,resume_002.docx;resume_005.docx;resume_008.docx;resume_012.docx;resume_015.docx;resume_018.docx;resume_022.docx;resume_025.docx;resume_028.docx
+jd_003.txt,resume_003.docx;resume_007.docx;resume_010.docx;resume_013.docx;resume_017.docx;resume_020.docx;resume_023.docx;resume_027.docx;resume_030.docx
+jd_004.txt,resume_005.docx;resume_009.docx;resume_015.docx;resume_019.docx;resume_025.docx;resume_029.docx
+jd_005.txt,resume_004.docx;resume_014.docx;resume_024.docx
